@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Runbook Excel Finder</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">RUNBOOK TOOL</p>
+        <h1>Find rows in Excel</h1>
+        <p class="intro">Search a runbook workbook and return every matching row.</p>
+      </header>
+
+      <form id="search-form">
+        <label for="workbook">Excel workbook</label>
+        <input id="workbook" name="workbook" type="file"
+               accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+               required>
+
+        <label for="terms">Words to find</label>
+        <textarea id="terms" name="terms" rows="3"
+                  placeholder="For example: restart, database, escalation"
+                  required></textarea>
+        <p class="hint">Separate words with commas or new lines. A row is returned when it contains any word.</p>
+
+        <button id="search-button" type="submit">Search workbook</button>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <section id="results" aria-label="Matching rows"></section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

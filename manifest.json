@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Runbook Excel Finder",
+  "version": "1.0.0",
+  "description": "Find runbook rows in an Excel workbook using words you provide.",
+  "action": {
+    "default_title": "Runbook Excel Finder",
+    "default_popup": "popup.html"
+  }
+}
